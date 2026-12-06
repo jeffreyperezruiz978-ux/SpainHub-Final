@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "client_sha256": "81668bc193ab431bb6eb0df558065f5223f77846bb4b3d165d9bbac99b9149ec",
-  "source_sha256": "258dc3c8153b5fa36abd420467a0ef1e8b2da67faaabf32d5a0536569f1a5fb2",
-  "source_bytes": 247798,
-  "obfuscated_bytes": 334224
+  "version": "1.2",
+  "client_sha256": "3f25e20ac8c682c25b42f6d6059475798e535cb0d5ace81503a2c12c99ebcb74",
+  "source_sha256": "577fd3feb774b4ae6b346c154842ffb46fc1714f87f10344155f10652709a6eb",
+  "source_bytes": 280896,
+  "obfuscated_bytes": 378721
 }
