@@ -1,9 +1,12 @@
 {
-  "version": "1.3-remote",
-  "source_sha256": "65622d92ab7da4ffee6dd69d6094547c4bc9fe460ca4d1381e463e59b888a751",
-  "client_sha256": "b95dff8d1d4494c958214d633fb2697568a412b0f71c786d9c042ce349cc7ec8",
-  "source_bytes": 303807,
-  "obfuscated_bytes": 409603,
+  "version": "1.4-remote",
+  "source_sha256": "9ada9e7e144777e876d6b9569751f641c5fab830a59c664e81860e63d7bf3830",
+  "client_sha256": "96416d843d24b1ec8054a0b9c75855b3fa0a053963300a2e8dea3da622fdfe58",
+  "source_bytes": 338885,
+  "obfuscated_bytes": 456766,
   "obfuscation": "reversible",
-  "native_crash_resolved": false
+  "native_crash_resolved": false,
+  "pages": 11,
+  "new_local_actions": 100,
+  "sidebar_navigation_fixed": true
 }
